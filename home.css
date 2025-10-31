@@ -1,0 +1,39 @@
+/* Video section */
+.video-container {
+  position: relative;
+  width: 100%;
+}
+.background-video {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+}
+/* Texto centrado sobre el video sin ocupar toda la pantalla */
+.text-overlay {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: var(--white-lol);
+  text-align: center;
+  z-index: 2;
+  width: 90%;
+  padding: 0 1rem;
+}
+.text-overlay h1 {
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  color: var(--gold-lol);
+  text-shadow: 1px 1px 5px #000, 0 0 8px #a67c00;
+}
+.text-overlay p {
+  font-weight: bold;
+  letter-spacing: 1px;
+  color: var(--white-lol);
+  text-shadow: 1px 1px 20px #000, 0 0 10px #918b8b;
+}

@@ -1,0 +1,68 @@
+:root {
+  --gold-lol: #e5c07b;
+  --white-lol: #f0f0f0;
+  /* alturas por breakpoint */
+  --navbar-h-desktop: 56px;
+  --navbar-h-tablet: 230px;
+  --navbar-h-mobile: 230px; /* subir si tu menú necesita más espacio */
+}
+/* Navbar superior */
+body {
+  margin: 0;
+  padding-top: var(--navbar-h-desktop);
+  font-family: "Cinzel", serif;
+}
+.navbar-frame {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  width: 100%;
+  height: var(--navbar-h-desktop);
+  border: none;
+  z-index: 1040;
+  background: transparent;
+}
+/* Mantener dropdown oscuro y legible */
+.dropdown-menu.bg-dark .dropdown-item {
+  color: var(--white-lol);
+}
+.dropdown-menu.bg-dark .dropdown-item:hover,
+.dropdown-menu.bg-dark .dropdown-item:focus {
+  background-color: rgba(255, 255, 255, 0.08);
+  color: var(--white-lol);
+}
+.dropdown-menu.bg-dark .dropdown-divider {
+  border-color: rgba(255, 255, 255, 0.12);
+}
+/* Pantallas de iPad y dispositivos similares */
+@media (min-width: 577px) and (max-width: 1024px) {
+  .navbar-frame { height: var(--navbar-h-tablet); }
+  body { padding-top: var(--navbar-h-tablet); }
+  .background-video {
+    height: 70vh; /* Ajusta la altura del video */
+  }
+  .text-overlay h1 {
+    font-size: 2rem; /* Ajusta el tamaño del título */
+  }
+  .text-overlay p {
+    font-size: 1.1rem; /* Ajusta el tamaño del texto */
+  }
+}
+/* Pantallas pequeñas */
+@media (max-width: 576px) {
+  .navbar-frame { height: var(--navbar-h-mobile); }
+  body { padding-top: var(--navbar-h-mobile); }
+  .background-video {
+    height: 60vh;
+    width: 100vw;
+    object-position: center; /* asegura que siga centrado */
+  }
+  .text-overlay h1 {
+    font-size: 1.6rem;
+  }
+  .text-overlay p {
+    font-size: 0.95rem;
+  }
+}
+

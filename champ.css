@@ -1,0 +1,27 @@
+/* Cartas FlexBox */
+.container-cards {
+  display: flex;
+  flex-flow: wrap;
+  align-items: flex-start;
+  justify-content: space-around;
+  gap: 20px;
+  margin-left: 3%;
+  margin-right: 3%;
+  margin-top: 40px;
+}
+.card-title {
+  color: var(--white-lol);
+  font-weight: bold;
+}
+.card-text {
+  color: var(--white-lol);
+}
+.btn-outline-light {
+  transition: all 0.3s ease;
+}
+.btn-outline-light:hover {
+  background-color: var(--gold-lol);
+  color: #000;
+  border-color: var(--gold-lol);
+}
+
