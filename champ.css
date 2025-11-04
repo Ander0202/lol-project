@@ -25,3 +25,6 @@
   border-color: var(--gold-lol);
 }
 
+.modal-body {
+font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif
+}
